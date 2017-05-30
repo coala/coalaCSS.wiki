@@ -1,3 +1,1 @@
-coala 2017
-
-
+<p align="center">Made with 🍜  &nbsp;  & ❤️ &nbsp;  at coala</p>
