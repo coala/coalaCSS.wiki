@@ -14,10 +14,3 @@ coalaCSS is a CSS library created to keep all the styling used throughout coala 
 
 - In case of a UI bug, individual patches to every web project repo was required, now we have a centralised source.
 - Its a clean way to reuse coala.io's UI components in projects repository, instead of cherry picking CSS.
-
-<br><br><br>
-
-
-
-<p align="center"> Made with 🍜  &nbsp; &amp; ❤️  &nbsp;  at coala </p>
-
